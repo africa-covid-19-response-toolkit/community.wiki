@@ -19,6 +19,6 @@
 
 ## HEX Codes
 
-#122A40
-#FFD443
-#F2EBEE
+- #122A40
+- #FFD443
+- #F2EBEE
